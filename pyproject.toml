@@ -1,0 +1,14 @@
+[project]
+name = "video-blackness"
+version = "0.1.0"
+description = "Analyze blackness over time in conveyor belt video files."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "opencv-python-headless",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
